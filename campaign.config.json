@@ -1,0 +1,229 @@
+{
+  "_instructions": "Verified campaign data sourced directly from uploaded hospital documents and official ImpactGuru link.",
+  "siteUrl": "",
+  "impactguruUrl": "http://impactguru.com/s/GVhdJM",
+  "child": {
+    "displayName": {
+      "en": "Vaishnavi Swapnil Shinge",
+      "hi": "वैष्णवी स्वप्निल शिंगे",
+      "mr": "वैष्णवी स्वप्निल शिंगे"
+    },
+    "age": {
+      "en": "8 years old",
+      "hi": "8 वर्ष",
+      "mr": "८ वर्षे"
+    },
+    "location": {
+      "en": "Hupari, Kolhapur, Maharashtra",
+      "hi": "हुपरी, कोल्हापुर, महाराष्ट्र",
+      "mr": "हुपरी, कोल्हापूर, महाराष्ट्र"
+    }
+  },
+  "medical": {
+    "conditionTitle": {
+      "en": "Brain Tumour (Medulloblastoma)",
+      "hi": "ब्रेन ट्यूमर (मेडुलोब्लास्टोमा)",
+      "mr": "ब्रेन ट्यूमर (मेड्युलोब्लास्टोमा)"
+    },
+    "verifiedSummary": {
+      "en": "According to her contrast Brain MRI (20 Nov 2026) and Whole-Body FDG PET-CT scan (25 Nov 2026), 8-year-old Vaishnavi has a fourth-ventricle / cerebellar vermis mass lesion diagnosed as likely Medulloblastoma (brain tumour), with no other metabolically active disease detected elsewhere in the body. Under neurosurgeon Dr. Kaustubh Waikar at Siddhant Hospital & Research Center, Kolhapur, she requires surgical craniotomy and ICU care with an estimated 15-day hospital stay.",
+      "hi": "उनकी ब्रेन एमआरआई (20 नवंबर 2026) और होल-बॉडी PET-CT स्कैन (25 नवंबर 2026) रिपोर्ट के अनुसार, 8 वर्षीय वैष्णवी के मस्तिष्क के चौथे वेंट्रिकल (cerebellar vermis) में ट्यूमर (संभावित मेडुलोब्लास्टोमा) पाया गया है, जबकि शरीर के अन्य हिस्सों में कोई अन्य सक्रिय बीमारी नहीं देखी गई है। सिद्धांत हॉस्पिटल एंड रिसर्च सेंटर, कोल्हापुर में न्यूरोसर्जन डॉ. कौस्तुभ वाईकर की देखरेख में उन्हें क्रैनियोटॉमी सर्जरी, ICU देखभाल और लगभग 15 दिनों के अस्पताल में भर्ती रहने की आवश्यकता है।",
+      "mr": "त्यांच्या ब्रेन एमआरआय (२० नोव्हेंबर २०२६) आणि होल-बॉडी PET-CT स्कॅन (२५ नोव्हेंबर २०२६) अहवालानुसार, ८ वर्षीय वैष्णवी यांच्या मेंदूच्या चौथ्या व्हेंट्रिकलमध्ये (cerebellar vermis) ट्यूमर (संभाव्य मेड्युलोब्लास्टोमा) आढळला असून शरीराच्या इतर भागांत इतर सक्रिय आजार आढळलेला नाही. सिद्धांत हॉस्पिटल अँड रिसर्च सेंटर, कोल्हापूर येथे न्यूरोसर्जन डॉ. कौस्तुभ वाईकर यांच्या देखरेखीखाली त्यांना क्रॅनियोटॉमी शस्त्रक्रिया, ICU उपचार आणि सुमारे १५ दिवसांच्या रुग्णालय वास्तव्याची आवश्यकता आहे."
+    },
+    "hospitalName": {
+      "en": "Siddhant Hospital & Research Center, Kolhapur (Dr. Kaustubh Waikar)",
+      "hi": "सिद्धांत हॉस्पिटल एंड रिसर्च सेंटर, कोल्हापुर (डॉ. कौस्तुभ वाईकर)",
+      "mr": "सिद्धांत हॉस्पिटल अँड रिसर्च सेंटर, कोल्हापूर (डॉ. कौस्तुभ वाईकर)"
+    },
+    "treatmentPlan": {
+      "en": "Surgical Craniotomy, ICU care, and post-operative hospitalization (estimated 15 days).",
+      "hi": "क्रैनियोटॉमी सर्जरी, ICU देखभाल और लगभग 15 दिनों का अस्पताल उपचार।",
+      "mr": "क्रॅनियोटॉमी शस्त्रक्रिया, ICU उपचार आणि सुमारे १५ दिवसांचे रुग्णालयीन वास्तव्य."
+    },
+    "urgencyReason": {
+      "en": "As certified by Siddhant Hospital & Research Center (30 Nov 2026), Vaishnavi requires urgent neurosurgical craniotomy and ICU care estimated at ₹8,00,000, and the treatment is not covered under RBSK/ADIP, MJPJAY, or Charity schemes on the hospital certification form. Her family in Hupari, Kolhapur cannot manage this ₹8,00,000 cost alone.",
+      "hi": "सिद्धांत हॉस्पिटल एंड रिसर्च सेंटर (30 नवंबर 2026) के प्रमाणपत्र के अनुसार, वैष्णवी को तत्काल न्यूरोसर्जिकल क्रैनियोटॉमी और ICU देखभाल की आवश्यकता है जिसका खर्च ₹8,00,000 आंका गया है, और अस्पताल प्रमाणपत्र के अनुसार यह इलाज RBSK/ADIP, MJPJAY या चैरिटी श्रेणी में कवर नहीं है। हुपरी, कोल्हापुर का उनका परिवार अकेले ₹8,00,000 का यह खर्च नहीं उठा सकता।",
+      "mr": "सिद्धांत हॉस्पिटल अँड रिसर्च सेंटरच्या (३० नोव्हेंबर २०२६) प्रमाणपत्रानुसार, वैष्णवीला तातडीच्या क्रॅनियोटॉमी शस्त्रक्रियेची आणि ICU उपचारांची गरज असून त्याचा खर्च ₹8,00,000 इतका आहे. रुग्णालयाच्या प्रमाणपत्रानुसार हा उपचार RBSK/ADIP, MJPJAY किंवा चॅरिटी योजनेअंतर्गत येत नाही. हुपरी, कोल्हापूर येथील तिचे कुटुंब ₹8,00,000 चा हा खर्च एकट्याने पेलू शकत नाही."
+    }
+  },
+  "fundraising": {
+    "targetAmountFormatted": {
+      "en": "₹8,00,000 (Eight Lakh Rupees)",
+      "hi": "₹8,00,000 (आठ लाख रुपये)",
+      "mr": "₹8,00,000 (आठ लाख रुपये)"
+    },
+    "estimateDate": "30/11/2026",
+    "costBreakdown": [
+      {
+        "label": {
+          "en": "Surgical – Craniotomy & ICU Care (Likely stay: 15 days)",
+          "hi": "सर्जरी – क्रैनियोटॉमी और ICU देखभाल (अनुमानित भर्ती: 15 दिन)",
+          "mr": "शस्त्रक्रिया – क्रॅनियोटॉमी आणि ICU उपचार (अंदाजे वास्तव्य: १५ दिवस)"
+        },
+        "amountFormatted": {
+          "en": "₹8,00,000",
+          "hi": "₹8,00,000",
+          "mr": "₹8,00,000"
+        }
+      },
+      {
+        "label": {
+          "en": "Hospital Category (RBSK / ADIP / MJPJAY / Charity)",
+          "hi": "अस्पताल श्रेणी (RBSK / ADIP / MJPJAY / चैरिटी)",
+          "mr": "रुग्णालय श्रेणी (RBSK / ADIP / MJPJAY / चॅरिटी)"
+        },
+        "amountFormatted": {
+          "en": "Not Covered (No)",
+          "hi": "कवर नहीं (नहीं)",
+          "mr": "लागू नाही (नाही)"
+        }
+      }
+    ]
+  },
+  "familyContact": {
+    "contactName": "Vaishnavi's Family (Shinge Family)",
+    "relationship": {
+      "en": "Patient Family Contact (listed on Hospital Form)",
+      "hi": "परिवार संपर्क (अस्पताल प्रमाणपत्र पर दर्ज)",
+      "mr": "कुटुंबाचा संपर्क (रुग्णालयाच्या अर्जावर नोंदवलेला)"
+    },
+    "phone": "+91 9356972297",
+    "whatsappNumber": "+91 9356972297",
+    "email": "",
+    "cityState": {
+      "en": "Hupari, Dist. Kolhapur, Maharashtra",
+      "hi": "हुपरी, जिला कोल्हापुर, महाराष्ट्र",
+      "mr": "हुपरी, जि. कोल्हापूर, महाराष्ट्र"
+    }
+  },
+  "photos": [
+    {
+      "file": "vaishnavi-portrait-2.jpg",
+      "alt": {
+        "en": "Photograph of 8-year-old Vaishnavi Swapnil Shinge in traditional attire",
+        "hi": "पारंपरिक पोशाख में 8 वर्षीय वैष्णवी स्वप्निल शिंगे की तस्वीर",
+        "mr": "पारंपरिक वेशभूषेतील ८ वर्षीय वैष्णवी स्वप्निल शिंगे हिचे छायाचित्र"
+      },
+      "caption": {
+        "en": "Vaishnavi Swapnil Shinge (Age 8, Hupari, Kolhapur) — fighting Brain Tumour (Medulloblastoma)",
+        "hi": "वैष्णवी स्वप्निल शिंगे (उम्र 8 वर्ष, हुपरी, कोल्हापुर) — ब्रेन ट्यूमर (मेडुलोब्लास्टोमा) से जूझ रही हैं",
+        "mr": "वैष्णवी स्वप्निल शिंगे (वय ८ वर्षे, हुपरी, कोल्हापूर) — ब्रेन ट्यूमरशी (मेड्युलोब्लास्टोमा) झुंज देत आहे"
+      }
+    },
+    {
+      "file": "vaishnavi-portrait-1.jpg",
+      "alt": {
+        "en": "Smiling photograph of 8-year-old Vaishnavi Swapnil Shinge",
+        "hi": "8 वर्षीय वैष्णवी स्वप्निल शिंगे की मुस्कुराती हुई तस्वीर",
+        "mr": "८ वर्षीय वैष्णवी स्वप्निल शिंगे हिचे हसरे छायाचित्र"
+      },
+      "caption": {
+        "en": "Your support gives Vaishnavi a fighting chance at recovery.",
+        "hi": "आपका सहयोग वैष्णवी को स्वस्थ होने का एक और मौका दे सकता है।",
+        "mr": "तुमची मदत वैष्णवीला बरे होण्याची आणखी एक संधी देऊ शकते."
+      }
+    }
+  ],
+  "documents": [
+    {
+      "file": "siddhant-hospital-cost-certification.jpg",
+      "originalLanguage": "English",
+      "issuedBy": {
+        "en": "Siddhant Hospital & Research Center, Kolhapur (Dr. Kaustubh Waikar)",
+        "hi": "सिद्धांत हॉस्पिटल एंड रिसर्च सेंटर, कोल्हापुर (डॉ. कौस्तुभ वाईकर)",
+        "mr": "सिद्धांत हॉस्पिटल अँड रिसर्च सेंटर, कोल्हापूर (डॉ. कौस्तुभ वाईकर)"
+      },
+      "date": "30/11/2026",
+      "title": {
+        "en": "Hospital Cost Certification Form (₹8,00,000 Estimate)",
+        "hi": "अस्पताल लागत प्रमाणपत्र (₹8,00,000 अनुमान)",
+        "mr": "रुग्णालय खर्च प्रमाणपत्र (₹8,00,000 अंदाजपत्रक)"
+      },
+      "translatedSummary": {
+        "en": "Certifies diagnosis of Brain Tumour Medulloblastoma for Miss Vaishnavi Swapnil Shinge (8/F, Hupari, Kolhapur), under Dr. Kaustubh Waikar (MMC Reg. 2000/07/2354). Estimated cost of treatment: ₹8,00,000 (Eight Lakh Rupees) for Surgical – Craniotomy and ICU care, with an expected 15-day stay.",
+        "hi": "डॉ. कौस्तुभ वाईकर द्वारा प्रमाणित कि वैष्णवी स्वप्निल शिंगे (8 वर्ष, हुपरी, कोल्हापुर) को ब्रेन ट्यूमर (मेडुलोब्लास्टोमा) है। क्रैनियोटॉमी सर्जरी, ICU देखभाल और लगभग 15 दिनों के अस्पताल में रहने का अनुमानित खर्च ₹8,00,000 (आठ लाख रुपये) है।",
+        "mr": "डॉ. कौस्तुभ वाईकर यांनी प्रमाणित केले आहे की वैष्णवी स्वप्निल शिंगे (वय ८, हुपरी, कोल्हापूर) यांना ब्रेन ट्यूमर (मेड्युलोब्लास्टोमा) आहे. क्रॅनियोटॉमी शस्त्रक्रिया, ICU उपचार आणि सुमारे १५ दिवसांच्या वास्तव्याचा अंदाजित खर्च ₹8,00,000 (आठ लाख रुपये) आहे."
+      }
+    },
+    {
+      "file": "shrutika-scan-mri-brain-report.jpg",
+      "originalLanguage": "English",
+      "issuedBy": {
+        "en": "Shrutika Scan, Kolhapur (Dr. Kushal Bhatkal)",
+        "hi": "श्रुतिका स्कैन, कोल्हापुर (डॉ. कुशल भटकल)",
+        "mr": "श्रुतिका स्कॅन, कोल्हापूर (डॉ. कुशल भटकल)"
+      },
+      "date": "20/11/2026",
+      "title": {
+        "en": "MRI Brain with Contrast Report",
+        "hi": "ब्रेन एमआरआई (कंट्रास्ट) रिपोर्ट",
+        "mr": "ब्रेन एमआरआय (कॉन्ट्रास्ट) अहवाल"
+      },
+      "translatedSummary": {
+        "en": "Shows a well-defined intraventricular lesion measuring about 2 × 3.5 × 2.4 cm in the fourth ventricle with mild adjacent cerebellar edema; impression states neoplastic etiology, likely Medulloblastoma, with histopathological correlation suggested.",
+        "hi": "ब्रेन एमआरआई में चौथे वेंट्रिकल में लगभग 2 × 3.5 × 2.4 सेमी का ट्यूमर दिखाई देता है और पास के सेरिबेलम में हल्की सूजन है। रिपोर्ट के अनुसार यह संभावित मेडुलोब्लास्टोमा है।",
+        "mr": "ब्रेन एमआरआयमध्ये चौथ्या व्हेंट्रिकलमध्ये सुमारे २ × ३.५ × २.४ सेमीचा ट्यूमर दिसून येतो आणि शेजारील सेरेबेलममध्ये सौम्य सूज आहे. अहवालानुसार हा संभाव्य मेड्युलोब्लास्टोमा आहे."
+      }
+    },
+    {
+      "file": "nucleus-pet-ct-scan-page-1.jpg",
+      "originalLanguage": "English",
+      "issuedBy": {
+        "en": "Nucleus Digital PET & Molecular Imaging Centre, Kolhapur",
+        "hi": "न्यूक्लियस डिजिटल PET एंड मॉलिक्यूलर इमेजिंग सेंटर, कोल्हापुर",
+        "mr": "न्यूक्लियस डिजिटल PET अँड मॉलिक्युलर इमेजिंग सेंटर, कोल्हापूर"
+      },
+      "date": "25/11/2026",
+      "title": {
+        "en": "Whole Body 18F-FDG PET-CT Scan (Page 1 of 2)",
+        "hi": "होल बॉडी PET-CT स्कैन रिपोर्ट (पृष्ठ 1 / 2)",
+        "mr": "होल बॉडी PET-CT स्कॅन अहवाल (पान १ / २)"
+      },
+      "translatedSummary": {
+        "en": "Details whole-body PET-CT scan findings showing an enhancing lesion in the cerebellar vermis involving the fourth ventricle (42 × 22 × 29 mm; SUVmax 21.0), with no significant FDG-avid disease in the chest, abdomen, or pelvis.",
+        "hi": "होल-बॉडी PET-CT स्कैन में सेरिबेलर वर्मिस और चौथे वेंट्रिकल में 42 × 22 × 29 मिमी की गांठ दर्ज की गई है, जबकि छाती, पेट या पेल्विस में कोई असामान्य सक्रिय बीमारी नहीं पाई गई।",
+        "mr": "होल-बॉडी PET-CT स्कॅनमध्ये सेरेबेलर वर्मिस व चौथ्या व्हेंट्रिकलमध्ये ४२ × २२ × २९ मिमीची गाठ नोंदवली आहे, तर छाती, पोट किंवा पेल्विसमध्ये इतर कोणताही सक्रिय आजार आढळलेला नाही."
+      }
+    },
+    {
+      "file": "nucleus-pet-ct-scan-page-2.jpg",
+      "originalLanguage": "English",
+      "issuedBy": {
+        "en": "Nucleus Digital PET & Molecular Imaging Centre (Dr. Shreyas Kudachi)",
+        "hi": "न्यूक्लियस डिजिटल PET एंड इमेजिंग सेंटर (डॉ. श्रेयस कुडची)",
+        "mr": "न्यूक्लियस डिजिटल PET अँड इमेजिंग सेंटर (डॉ. श्रेयस कुडची)"
+      },
+      "date": "25/11/2026",
+      "title": {
+        "en": "Whole Body PET-CT Scan Opinion (Page 2 of 2)",
+        "hi": "होल बॉडी PET-CT स्कैन निष्कर्ष (पृष्ठ 2 / 2)",
+        "mr": "होल बॉडी PET-CT स्कॅन निष्कर्ष (पान २ / २)"
+      },
+      "translatedSummary": {
+        "en": "Nuclear Medicine opinion confirms a hypermetabolic mass lesion in the cerebellar vermis involving the fourth ventricle (likely primary malignant etiology ?medulloblastoma) and no other significant metabolically active disease elsewhere in the body.",
+        "hi": "रिपोर्ट का निष्कर्ष पुष्टि करता है कि चौथे वेंट्रिकल/सेरिबेलर वर्मिस में संभावित मेडुलोब्लास्टोमा ट्यूमर है और पूरे शरीर में कहीं और सक्रिय रोग नहीं है।",
+        "mr": "अहवालातील निष्कर्षानुसार चौथ्या व्हेंट्रिकल/सेरेबेलर वर्मिसमध्ये संभाव्य मेड्युलोब्लास्टोमा ट्यूमर असून शरीराच्या इतर भागांत सक्रिय आजार आढळलेला नाही."
+      }
+    },
+    {
+      "file": "shanti-pathology-lab-reports.pdf",
+      "originalLanguage": "English",
+      "issuedBy": {
+        "en": "Shanti Pathology Laboratory, Kolhapur (Dr. Atul Ranade)",
+        "hi": "शांति पैथोलॉजी लेबोरेटरी, कोल्हापुर (डॉ. अतुल रानडे)",
+        "mr": "शांती पॅथॉलॉजी लॅबोरेटरी, कोल्हापूर (डॉ. अतुल रानडे)"
+      },
+      "date": "27/11/2026",
+      "title": {
+        "en": "Pre-Operative Pathology & Blood Investigation Reports (11 Pages, PDF)",
+        "hi": "सर्जरी-पूर्व पैथोलॉजी और रक्त जांच रिपोर्ट (11 पृष्ठ, PDF)",
+        "mr": "शस्त्रक्रियापूर्व पॅथॉलॉजी व रक्त तपासणी अहवाल (११ पाने, PDF)"
+      },
+      "translatedSummary": {
+        "en": "Complete 11-page pre-surgical lab workup referred by Dr. Kaustubh Waikar: CBC, blood sugar, kidney function (urea/creatinine), electrolytes, prothrombin time (INR), liver profile, viral serology (HIV/HBsAg/Anti-HCV Non-Reactive), and urine examination.",
+        "hi": "डॉ. कौस्तुभ वाईकर द्वारा संदर्भित 11 पृष्ठों की सर्जरी-पूर्व जांच: सीबीसी, ब्लड शुगर, किडनी, इलेक्ट्रोलाइट्स, पीटी/आईएनआर, लिवर प्रोफाइल, वायरल जांच (गैर-प्रतिक्रियाशील) और यूरिन जांच।",
+        "mr": "डॉ. कौस्तुभ वाईकर यांनी सुचवलेले ११ पानांचे शस्त्रक्रियापूर्व लॅब अहवाल: CBC, ब्लड शुगर, किडनी व लिव्हर तपासणी, इलेक्ट्रोलाइट्स, PT/INR, व्हायरल सेरोलॉजी (Non-Reactive) आणि लघवी तपासणी."
+      }
+    }
+  ]
+}

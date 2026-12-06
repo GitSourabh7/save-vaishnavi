@@ -1,0 +1,11 @@
+{
+  "name": "emergency-medical-fundraiser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual (English, Hindi, Marathi) emergency medical fundraising website redirecting to ImpactGuru.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "configure": "node scripts/configure.mjs"
+  }
+}

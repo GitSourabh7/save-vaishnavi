@@ -1,0 +1,191 @@
+{
+  "lang": "en",
+  "langName": "English",
+  "locale": "en_IN",
+  "seo": {
+    "title": "Help Save Her Life – Urgent Medical Fundraising Appeal",
+    "description": "She is fighting a serious medical condition and needs urgent treatment. Review verified medical documents and support her through the official ImpactGuru campaign.",
+    "ogTitle": "Help Save Her Life. Give Her a Fighting Chance.",
+    "ogDescription": "Urgent medical treatment appeal. View verified hospital documents and contribute directly via the official ImpactGuru campaign."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "languageSwitcher": "Choose website language",
+    "mainNav": "Primary navigation",
+    "mobileStickyBar": "Urgent donation action bar",
+    "openDocument": "Open original medical document",
+    "closeModal": "Close document viewer",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomReset": "Reset zoom",
+    "previousPhoto": "Previous photograph",
+    "nextPhoto": "Next photograph",
+    "selectPhoto": "View photograph",
+    "externalLinkNote": "Opens official ImpactGuru campaign in a new tab",
+    "imageUnavailable": "Photograph could not be loaded",
+    "documentUnavailable": "Document preview could not be loaded. Use the open original button below."
+  },
+  "nav": {
+    "brandBadge": "Verified Medical Appeal",
+    "story": "Her Situation",
+    "documents": "Medical Documents",
+    "requirement": "Treatment Cost",
+    "share": "Share",
+    "faq": "FAQs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "urgentTag": "Urgent Medical Appeal",
+    "headline": "Help Save Her Life. Give Her a Fighting Chance.",
+    "supportingMessage": "She is fighting a serious medical condition. Her family is doing everything possible to get her the treatment she needs. But they cannot face this financial burden alone. Your support can help them move forward.",
+    "primaryCta": "DONATE NOW – HELP SAVE HER LIFE",
+    "secondaryDocumentsCta": "View Medical Documents",
+    "secondaryShareCta": "Share on WhatsApp",
+    "redirectNote": "You will be redirected to the official ImpactGuru campaign page. No payments are collected on this website.",
+    "whoLabel": "Who needs help",
+    "whoFallback": "A young girl fighting for her life (verified details pending entry)",
+    "conditionLabel": "Medical condition",
+    "conditionFallback": "Serious medical condition — refer to verified hospital documents once uploaded",
+    "hospitalLabel": "Treating hospital",
+    "hospitalFallback": "Details will match the uploaded hospital estimate",
+    "goalLabel": "Treatment requirement",
+    "goalFallback": "Pending verified hospital treatment estimate",
+    "photoAltFallback": "Photograph of the child needing urgent medical treatment",
+    "photoPendingTitle": "Child's photograph not added yet",
+    "photoPendingDesc": "Add her verified photograph in content/photos/ and link it in campaign.config.json.",
+    "ctaPendingNote": "Official ImpactGuru campaign link has not been configured yet. Add impactguruUrl in campaign.config.json to activate donations."
+  },
+  "story": {
+    "eyebrow": "Her Fight & Urgent Need",
+    "title": "Why Your Help Matters Right Now",
+    "subtitle": "Every word here reflects verified medical records and the family's real struggle.",
+    "treatmentPlanTitle": "Recommended Medical Care",
+    "treatmentPlanFallback": "Verified treatment details from her doctors will appear here once added from the hospital records.",
+    "urgencyTitle": "Why Support Is Needed Urgently",
+    "urgencyFallback": "Timely treatment is critical. Financial barriers should never stand between a child and life-saving medical care.",
+    "howToHelpTitle": "How You Can Help Today",
+    "step1Title": "Contribute via ImpactGuru",
+    "step1Desc": "Every contribution goes directly through the official ImpactGuru campaign link.",
+    "step2Title": "Verify the Documents",
+    "step2Desc": "Review the unmodified medical reports and hospital estimate published on this page.",
+    "step3Title": "Share With Your Circle",
+    "step3Desc": "Forward this appeal on WhatsApp in English, Hindi, or Marathi so more kind people can help."
+  },
+  "fundraising": {
+    "eyebrow": "Financial Transparency",
+    "title": "Hospital Treatment Requirement",
+    "subtitle": "All financial figures are based strictly on actual hospital estimates without exaggeration.",
+    "requiredLabel": "Estimated Treatment Requirement",
+    "estimateDateLabel": "Hospital Estimate Date",
+    "platformLabel": "Official Donation Platform",
+    "platformValue": "ImpactGuru (Direct Official Campaign)",
+    "officialLinkLabel": "Official Campaign URL",
+    "linkPending": "Pending official ImpactGuru URL configuration",
+    "breakdownTitle": "Verified Hospital Estimate Breakdown",
+    "breakdownFallback": "Line-by-line hospital cost details will appear here once entered from the official hospital estimate.",
+    "noDirectPaymentTitle": "Zero Direct Payments on This Website",
+    "noDirectPaymentDesc": "This informational page does not process cards, UPI, or bank transfers. Clicking Donate takes you straight to the official ImpactGuru campaign."
+  },
+  "documents": {
+    "eyebrow": "Authentic Records",
+    "title": "Verified Medical Documents & Hospital Estimates",
+    "subtitle": "Inspect the original medical records supporting this appeal.",
+    "originalLanguageNoticeTitle": "Original Documents Preserved Unmodified",
+    "originalLanguageNoticeBody": "Medical reports and hospital estimates are displayed exactly as issued by the doctors and hospital, in their original language. Any summary shown beside a document is clearly labeled as a translation for convenience.",
+    "translatedSummaryBadge": "Translated Summary (Original document shown unmodified)",
+    "originalLanguageLabel": "Document language",
+    "issuedByLabel": "Issued by",
+    "dateLabel": "Date",
+    "viewDocumentBtn": "View Original Document",
+    "openPdfBtn": "Open PDF Document",
+    "downloadBtn": "Download Original",
+    "pendingTitle": "Medical Documents Pending Upload",
+    "pendingDesc": "Place unmodified medical reports and hospital estimates in content/documents/ and add them in campaign.config.json (or run npm run configure).",
+    "modalTitleFallback": "Original Medical Document",
+    "pdfFallbackText": "Your browser cannot display this PDF inline. Open or download the original document below."
+  },
+  "share": {
+    "eyebrow": "Multiply the Impact",
+    "title": "Share This Appeal in English, Hindi, or Marathi",
+    "subtitle": "Even if you cannot contribute financially right now, sharing this appeal with family, friends, and community groups can save her life.",
+    "chooseMessageLang": "Choose message language to share:",
+    "whatsappBtn": "Share on WhatsApp",
+    "facebookBtn": "Share on Facebook",
+    "copyLinkBtn": "Copy Campaign Link",
+    "nativeShareBtn": "Share via Phone Apps",
+    "previewLabel": "Message preview",
+    "localhostNotice": "Local preview URL shown below. As soon as you host this site on Cloudflare Pages, WhatsApp and Share buttons will automatically use your live Cloudflare website URL.",
+    "copySuccess": "Campaign link copied! Thank you for sharing.",
+    "copyError": "Could not copy automatically. Please copy the link from your browser address bar.",
+    "shareFailed": "Sharing could not be opened on this device. Please use Copy Campaign Link instead."
+  },
+  "trust": {
+    "eyebrow": "Trust & Verification",
+    "title": "Built on Honesty, Dignity, and Transparency",
+    "subtitle": "We respect the child's dignity and your trust. Only verified facts are shared here.",
+    "card1Title": "Genuine Medical Records",
+    "card1Desc": "Original hospital reports and treatment estimates are displayed unaltered so anyone can verify them.",
+    "card2Title": "Official ImpactGuru Link",
+    "card2Desc": "All donation buttons link solely to the official ImpactGuru fundraising campaign.",
+    "card3Title": "No Fabricated Claims",
+    "card3Desc": "Zero fake donor quotes, zero inflated costs, and zero unverified medical claims.",
+    "card4Title": "Family-Approved Contact",
+    "card4Desc": "Reach out directly to the family-approved contact for genuine verification questions.",
+    "contactTitle": "Family-Approved Contact Details",
+    "contactPersonLabel": "Contact Person",
+    "relationshipLabel": "Relationship",
+    "phoneLabel": "Phone",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "cityLabel": "Location",
+    "contactPending": "Family-approved contact details will appear here once added to campaign.config.json."
+  },
+  "faq": {
+    "eyebrow": "Common Questions",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Where does my donation go, and does this website collect money?",
+        "a": "This website never collects payments, bank details, or UPI transfers. Every donation button redirects you directly to the official ImpactGuru campaign page, where contributions are processed through ImpactGuru."
+      },
+      {
+        "q": "Why are the medical reports in English or their original format?",
+        "a": "To preserve complete authenticity, medical reports and hospital estimates are never altered or rewritten. We display the original issued documents as they are and provide clearly labeled translated summaries alongside them."
+      },
+      {
+        "q": "How can I verify that this appeal is genuine?",
+        "a": "You can inspect every uploaded medical report and hospital estimate in the Verified Medical Documents section, verify the official ImpactGuru campaign link, or reach out to the family-approved contact listed on this page."
+      },
+      {
+        "q": "Can I share this campaign in Hindi or Marathi with my relatives?",
+        "a": "Yes. You can switch the entire website to हिंदी or मराठी from the top header, and in the Share section you can also choose English, Hindi, or Marathi WhatsApp messages directly."
+      },
+      {
+        "q": "Can donors from outside Maharashtra or outside India contribute?",
+        "a": "Yes, visitors from any state in India or abroad can view the verified documents here and proceed to the official ImpactGuru campaign page to check available payment options in their region."
+      }
+    ]
+  },
+  "footer": {
+    "dignityNote": "Shared with the family's consent to seek urgent medical support while respecting the child's dignity and privacy.",
+    "disclaimer": "This website is an informational appeal page only. All donations are handled exclusively on ImpactGuru.",
+    "languagesTitle": "Available Languages",
+    "quickLinksTitle": "Quick Links",
+    "officialCampaignLink": "Official ImpactGuru Campaign"
+  },
+  "shareMessages": {
+    "en": "Urgent Medical Appeal for 8-year-old Vaishnavi: She is fighting a Brain Tumour (Medulloblastoma) and requires urgent craniotomy surgery and ICU care at Siddhant Hospital, Kolhapur (estimated ₹8,00,000). Her family cannot bear this cost alone. Please view her verified medical documents and donate via the official ImpactGuru campaign, or share this message to help save her life:",
+    "hi": "8 वर्षीय वैष्णवी के लिए जरूरी मदद की अपील: वह ब्रेन ट्यूमर (मेडुलोब्लास्टोमा) से जूझ रही है और उसे सिद्धांत हॉस्पिटल, कोल्हापुर में तुरंत सर्जरी और ICU इलाज (अनुमानित खर्च ₹8,00,000) की सख्त जरूरत है। उसका परिवार अकेले यह आर्थिक बोझ नहीं उठा सकता। कृपया उसके प्रमाणित मेडिकल दस्तावेज़ देखें, आधिकारिक ImpactGuru अभियान के ज़रिए मदद करें, या इस संदेश को आगे शेयर करें:",
+    "mr": "८ वर्षीय वैष्णवीसाठी तातडीची मदतीची विनंती: ती ब्रेन ट्यूमरशी (मेड्युलोब्लास्टोमा) झुंज देत आहे आणि तिला सिद्धांत हॉस्पिटल, कोल्हापूर येथे तातडीची शस्त्रक्रिया व ICU उपचारांची (अंदाजित खर्च ₹8,00,000) गरज आहे. तिचे कुटुंब हा खर्च एकट्याने पेलू शकत नाही. कृपया तिची अधिकृत वैद्यकीय कागदपत्रे पहा, ImpactGuru मोहिमेद्वारे मदत करा किंवा हा संदेश पुढे शेअर करा:"
+  },
+  "errors": {
+    "missingImpactGuruUrl": "Donations cannot open yet because the official ImpactGuru URL has not been added to campaign.config.json.",
+    "setupBannerTitle": "Setup Incomplete — Add Verified Campaign Details",
+    "setupBannerItems": {
+      "url": "Add the official ImpactGuru campaign URL",
+      "child": "Add child's name, age, and verified medical condition",
+      "photos": "Add at least one photograph in content/photos/",
+      "documents": "Add verified medical reports / hospital estimate in content/documents/"
+    }
+  }
+}
