@@ -15,9 +15,11 @@ npm run dev        # Builds and previews locally at http://127.0.0.1:4321/
 npm run configure  # Guided setup to update campaign details, photos, or reports
 ```
 
-## Cloudflare Pages Deployment
-- **Framework preset:** `None`
-- **Build command:** `npm run build`
-- **Build output directory:** `dist`
+## Cloudflare Deployment
+- **Cloudflare Workers & Pages (Git Integration):**
+  - **Build command:** `npm run build`
+  - **Deploy command:** `npx wrangler deploy` (configured via `wrangler.toml` `[assets] directory = "./dist"`)
+- **Cloudflare Pages (Direct Upload / Pages CLI):**
+  - **Build output directory:** `dist` (or `npx wrangler pages deploy dist`)
 
 See [HOW_TO_ADD_CONTENT.md](HOW_TO_ADD_CONTENT.md) for content and deployment details.
