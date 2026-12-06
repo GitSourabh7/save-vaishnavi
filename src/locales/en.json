@@ -110,6 +110,12 @@
     "subtitle": "Even if you cannot contribute financially right now, sharing this appeal with family, friends, and community groups can save her life.",
     "chooseMessageLang": "Choose message language to share:",
     "whatsappBtn": "Share on WhatsApp",
+    "whatsappVariantsTitle": "Send directly on WhatsApp in:",
+    "whatsappEnBtn": "WhatsApp – English",
+    "whatsappHiBtn": "WhatsApp – हिंदी",
+    "whatsappMrBtn": "WhatsApp – मराठी",
+    "whatsappModalTitle": "Choose WhatsApp Message Language",
+    "whatsappModalSubtitle": "Select the language you want to send on WhatsApp:",
     "facebookBtn": "Share on Facebook",
     "copyLinkBtn": "Copy Campaign Link",
     "nativeShareBtn": "Share via Phone Apps",
@@ -171,7 +177,8 @@
     "disclaimer": "This website is an informational appeal page only. All donations are handled exclusively on ImpactGuru.",
     "languagesTitle": "Available Languages",
     "quickLinksTitle": "Quick Links",
-    "officialCampaignLink": "Official ImpactGuru Campaign"
+    "officialCampaignLink": "Official ImpactGuru Campaign",
+    "designedByText": "Website designed by Sourabh"
   },
   "shareMessages": {
     "en": "Urgent Medical Appeal for 8-year-old Vaishnavi: She is fighting a Brain Tumour (Medulloblastoma) and requires urgent craniotomy surgery and ICU care at Siddhant Hospital, Kolhapur (estimated ₹8,00,000). Her family cannot bear this cost alone. Please view her verified medical documents and donate via the official ImpactGuru campaign, or share this message to help save her life:",

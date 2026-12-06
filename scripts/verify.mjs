@@ -50,6 +50,8 @@ for (const c of checks) {
   assert.ok(!html.includes('<aside class="setup-banner"'), `${c.file} should not show setup banner`);
   assert.ok(html.includes('vaishnavi-portrait-2.jpg'), `${c.file} missing primary photo`);
   assert.ok(html.includes('shanti-pathology-lab-reports.pdf'), `${c.file} missing PDF document`);
+  assert.ok(html.includes('https://sourabh.indevs.in'), `${c.file} missing footer credit link`);
+  assert.ok(html.includes('data-wa-variant="en"') && html.includes('data-wa-variant="hi"') && html.includes('data-wa-variant="mr"'), `${c.file} missing WhatsApp language variants`);
 }
 
 assert.ok(fs.existsSync(path.join(DIST, "_headers")), "Missing dist/_headers for Cloudflare Pages");

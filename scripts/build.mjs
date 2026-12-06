@@ -401,9 +401,9 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
             </div>
             <div class="btn-row">
               <a class="btn btn-secondary" href="#medical-documents">${escapeHtml(t.hero.secondaryDocumentsCta)}</a>
-              <a id="hero-whatsapp-btn" class="btn btn-whatsapp" href="#share-appeal" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              <button id="hero-whatsapp-btn" type="button" class="btn btn-whatsapp">${escapeHtml(
                 t.hero.secondaryShareCta
-              )}</a>
+              )}</button>
             </div>
           </div>
           <p class="redirect-note">${escapeHtml(t.hero.redirectNote)}</p>
@@ -557,6 +557,20 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
             <button id="share-copy-btn" type="button" class="btn btn-secondary">${escapeHtml(t.share.copyLinkBtn)}</button>
             <button id="share-native-btn" type="button" class="btn btn-secondary" hidden>${escapeHtml(t.share.nativeShareBtn)}</button>
           </div>
+          <div class="wa-variants-block">
+            <strong class="wa-variants-title">${escapeHtml(t.share.whatsappVariantsTitle)}</strong>
+            <div class="wa-variants-grid">
+              <a class="btn btn-whatsapp" data-wa-variant="en" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+                t.share.whatsappEnBtn
+              )}</a>
+              <a class="btn btn-whatsapp" data-wa-variant="hi" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+                t.share.whatsappHiBtn
+              )}</a>
+              <a class="btn btn-whatsapp" data-wa-variant="mr" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+                t.share.whatsappMrBtn
+              )}</a>
+            </div>
+          </div>
           <div id="share-status" class="share-status" role="status" aria-live="polite"></div>
         </div>
       </div>
@@ -617,34 +631,41 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <h3>${escapeHtml(t.nav.brandBadge)}</h3>
-        <p>${escapeHtml(t.footer.dignityNote)}</p>
-        <p>${escapeHtml(t.footer.disclaimer)}</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>${escapeHtml(t.nav.brandBadge)}</h3>
+          <p>${escapeHtml(t.footer.dignityNote)}</p>
+          <p>${escapeHtml(t.footer.disclaimer)}</p>
+        </div>
+        <div>
+          <h3>${escapeHtml(t.footer.languagesTitle)}</h3>
+          <ul class="footer-links">
+            <li><a href="/en/" data-lang-choice="en">English</a></li>
+            <li><a href="/hi/" data-lang-choice="hi">हिंदी</a></li>
+            <li><a href="/mr/" data-lang-choice="mr">मराठी</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>${escapeHtml(t.footer.quickLinksTitle)}</h3>
+          <ul class="footer-links">
+            <li><a href="#medical-documents">${escapeHtml(t.nav.documents)}</a></li>
+            <li><a href="#treatment-cost">${escapeHtml(t.nav.requirement)}</a></li>
+            <li><a href="#share-appeal">${escapeHtml(t.nav.share)}</a></li>
+            ${
+              impactguruUrl
+                ? `<li><a href="${escapeHtml(impactguruUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+                    t.footer.officialCampaignLink
+                  )}</a></li>`
+                : ""
+            }
+          </ul>
+        </div>
       </div>
-      <div>
-        <h3>${escapeHtml(t.footer.languagesTitle)}</h3>
-        <ul class="footer-links">
-          <li><a href="/en/" data-lang-choice="en">English</a></li>
-          <li><a href="/hi/" data-lang-choice="hi">हिंदी</a></li>
-          <li><a href="/mr/" data-lang-choice="mr">मराठी</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>${escapeHtml(t.footer.quickLinksTitle)}</h3>
-        <ul class="footer-links">
-          <li><a href="#medical-documents">${escapeHtml(t.nav.documents)}</a></li>
-          <li><a href="#treatment-cost">${escapeHtml(t.nav.requirement)}</a></li>
-          <li><a href="#share-appeal">${escapeHtml(t.nav.share)}</a></li>
-          ${
-            impactguruUrl
-              ? `<li><a href="${escapeHtml(impactguruUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
-                  t.footer.officialCampaignLink
-                )}</a></li>`
-              : ""
-          }
-        </ul>
+
+      <div class="footer-credit">
+        <span>${escapeHtml(t.footer.designedByText)}</span>
+        <a href="https://sourabh.indevs.in" target="_blank" rel="noopener noreferrer">https://sourabh.indevs.in</a>
       </div>
     </div>
   </footer>
@@ -653,11 +674,32 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
     <a class="btn btn-donate ${impactguruUrl ? "" : "is-disabled"}" href="${escapeHtml(donateHref)}" ${donateTargetAttrs} data-donate-cta>
       ${escapeHtml(t.hero.primaryCta)}
     </a>
-    <a id="sticky-whatsapp-btn" class="mobile-sticky-wa" href="#share-appeal" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(
+    <button id="sticky-whatsapp-btn" type="button" class="mobile-sticky-wa" style="border:none;cursor:pointer;" aria-label="${escapeHtml(
       t.share.whatsappBtn
     )}">
       WA
-    </a>
+    </button>
+  </div>
+
+  <div id="wa-modal" class="wa-modal" role="dialog" aria-modal="true" aria-labelledby="wa-modal-title" aria-hidden="true">
+    <div class="wa-modal-card">
+      <div class="wa-modal-head">
+        <h2 id="wa-modal-title">${escapeHtml(t.share.whatsappModalTitle)}</h2>
+        <button id="wa-modal-close" type="button" class="wa-modal-close" aria-label="${escapeHtml(t.a11y.closeModal)}">✕</button>
+      </div>
+      <p class="wa-modal-sub">${escapeHtml(t.share.whatsappModalSubtitle)}</p>
+      <div class="wa-modal-actions">
+        <a class="btn btn-whatsapp" data-wa-variant="en" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+          t.share.whatsappEnBtn
+        )}</a>
+        <a class="btn btn-whatsapp" data-wa-variant="hi" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+          t.share.whatsappHiBtn
+        )}</a>
+        <a class="btn btn-whatsapp" data-wa-variant="mr" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+          t.share.whatsappMrBtn
+        )}</a>
+      </div>
+    </div>
   </div>
 
   <div id="doc-modal" class="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" aria-hidden="true">

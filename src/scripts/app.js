@@ -115,12 +115,10 @@
     if (fbBtn) {
       fbBtn.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(shareUrl);
     }
-    if (heroWaBtn) {
-      heroWaBtn.href = "https://wa.me/?text=" + encodeURIComponent(buildShareText(activeLang));
-    }
-    if (stickyWaBtn) {
-      stickyWaBtn.href = "https://wa.me/?text=" + encodeURIComponent(buildShareText(activeLang));
-    }
+    document.querySelectorAll("[data-wa-variant]").forEach(function (link) {
+      var vLang = link.getAttribute("data-wa-variant") || activeLang;
+      link.href = "https://wa.me/?text=" + encodeURIComponent(buildShareText(vLang));
+    });
   }
 
   shareLangBtns.forEach(function (btn) {
@@ -283,5 +281,49 @@
     if (e.key === "Escape" && modal && modal.classList.contains("is-open")) {
       closeDocumentModal();
     }
+    if (e.key === "Escape" && waModal && waModal.classList.contains("is-open")) {
+      closeWaModal();
+    }
   });
+
+  // WhatsApp Language Chooser Modal (English, Hindi, Marathi variants)
+  var waModal = document.getElementById("wa-modal");
+  var waModalClose = document.getElementById("wa-modal-close");
+  var waLastTrigger = null;
+
+  function openWaModal(trigger) {
+    if (!waModal) return;
+    waLastTrigger = trigger;
+    document.body.classList.add("modal-open");
+    waModal.classList.add("is-open");
+    waModal.setAttribute("aria-hidden", "false");
+    if (waModalClose) waModalClose.focus();
+  }
+
+  function closeWaModal() {
+    if (!waModal) return;
+    waModal.classList.remove("is-open");
+    waModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+    if (waLastTrigger && typeof waLastTrigger.focus === "function") {
+      waLastTrigger.focus();
+    }
+  }
+
+  [heroWaBtn, stickyWaBtn].forEach(function (trigger) {
+    if (!trigger) return;
+    trigger.addEventListener("click", function (e) {
+      e.preventDefault();
+      openWaModal(trigger);
+    });
+  });
+
+  if (waModalClose) waModalClose.addEventListener("click", closeWaModal);
+  if (waModal) {
+    waModal.addEventListener("click", function (e) {
+      if (e.target === waModal) {
+        closeWaModal();
+      }
+    });
+  }
 })();
