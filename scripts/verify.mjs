@@ -52,6 +52,8 @@ for (const c of checks) {
   assert.ok(html.includes('shanti-pathology-lab-reports.pdf'), `${c.file} missing PDF document`);
   assert.ok(html.includes('https://sourabh.indevs.in'), `${c.file} missing footer credit link`);
   assert.ok(html.includes('data-wa-variant="en"') && html.includes('data-wa-variant="hi"') && html.includes('data-wa-variant="mr"'), `${c.file} missing WhatsApp language variants`);
+  assert.ok(!html.includes('id="share-whatsapp-btn"') && !html.includes('id="hero-whatsapp-btn"'), `${c.file} should not contain redundant Share on WhatsApp button`);
+  assert.ok(html.includes('class="btn-icon"'), `${c.file} missing social icons`);
 }
 
 assert.ok(fs.existsSync(path.join(DIST, "_headers")), "Missing dist/_headers for Cloudflare Pages");

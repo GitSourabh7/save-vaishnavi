@@ -1098,16 +1098,44 @@ html[lang="mr"] .hero h1 {
   gap: 10px;
 }
 
-@media (min-width: 560px) {
+@media (min-width: 520px) {
   .share-buttons-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
-@media (min-width: 900px) {
-  .share-buttons-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
+.btn-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.share-group {
+  margin-top: 14px;
+}
+
+.share-group + .share-group {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.share-group-title {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.btn-share-jump {
+  background: var(--trust);
+  color: #ffffff;
+  min-height: 48px;
+}
+
+.btn-share-jump:hover {
+  background: var(--trust-dark);
 }
 
 .btn-facebook {
@@ -1324,11 +1352,12 @@ html[lang="mr"] .hero h1 {
   box-shadow: 0 4px 12px var(--cta-shadow);
 }
 
-.mobile-sticky-wa {
+.mobile-sticky-share {
   min-height: 48px;
+  min-width: 48px;
   padding: 8px 12px;
   border-radius: var(--radius-sm);
-  background: var(--whatsapp);
+  background: var(--trust);
   color: #ffffff;
   text-decoration: none;
   font-weight: 800;
@@ -1444,72 +1473,4 @@ body.modal-open .mobile-sticky-cta {
   border: none;
   background: #ffffff;
   border-radius: 8px;
-}
-
-/* WhatsApp Language Chooser Modal */
-.wa-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 130;
-  background: rgba(12, 18, 26, 0.72);
-  display: none;
-  align-items: flex-end;
-  justify-content: center;
-  padding: 12px;
-}
-
-@media (min-width: 560px) {
-  .wa-modal {
-    align-items: center;
-  }
-}
-
-.wa-modal.is-open {
-  display: flex;
-}
-
-.wa-modal-card {
-  width: 100%;
-  max-width: 440px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  box-shadow: 0 20px 50px rgba(12, 18, 26, 0.3);
-}
-
-.wa-modal-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 6px;
-}
-
-.wa-modal-head h2 {
-  margin: 0;
-  font-size: 1.12rem;
-  color: var(--text);
-}
-
-.wa-modal-close {
-  min-width: 38px;
-  min-height: 38px;
-  border-radius: 8px;
-  border: 1px solid var(--border-strong);
-  background: var(--surface-soft);
-  color: var(--text);
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.wa-modal-sub {
-  margin: 0 0 14px;
-  color: var(--text-muted);
-  font-size: 0.92rem;
-}
-
-.wa-modal-actions {
-  display: grid;
-  gap: 10px;
 }

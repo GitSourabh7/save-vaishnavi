@@ -10,6 +10,14 @@ const DOCS_SRC = path.join(ROOT, "content", "documents");
 
 const LANGS = ["en", "hi", "mr"];
 
+const ICONS = {
+  whatsapp: `<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.34.08.13.08.74-.16 1.42z"/></svg>`,
+  facebook: `<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.49-1.46H16.7V4.94c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.22 1.53-4.22 4.34V11H7.2v3h2.75v8h3.55z"/></svg>`,
+  copy: `<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
+  share: `<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>`,
+  doc: `<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
+};
+
 function escapeHtml(value) {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -400,10 +408,10 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
               ${escapeHtml(t.hero.ctaPendingNote)}
             </div>
             <div class="btn-row">
-              <a class="btn btn-secondary" href="#medical-documents">${escapeHtml(t.hero.secondaryDocumentsCta)}</a>
-              <button id="hero-whatsapp-btn" type="button" class="btn btn-whatsapp">${escapeHtml(
+              <a class="btn btn-secondary" href="#medical-documents">${ICONS.doc}<span>${escapeHtml(t.hero.secondaryDocumentsCta)}</span></a>
+              <a class="btn btn-share-jump" href="#share-appeal">${ICONS.share}<span>${escapeHtml(
                 t.hero.secondaryShareCta
-              )}</button>
+              )}</span></a>
             </div>
           </div>
           <p class="redirect-note">${escapeHtml(t.hero.redirectNote)}</p>
@@ -547,28 +555,29 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
           </div>
           <p id="share-localhost-note" class="inline-warning" style="margin:0 0 14px;" hidden>${escapeHtml(t.share.localhostNotice)}</p>
 
-          <div class="share-buttons-grid">
-            <a id="share-whatsapp-btn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
-              t.share.whatsappBtn
-            )}</a>
-            <a id="share-facebook-btn" class="btn btn-facebook" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
-              t.share.facebookBtn
-            )}</a>
-            <button id="share-copy-btn" type="button" class="btn btn-secondary">${escapeHtml(t.share.copyLinkBtn)}</button>
-            <button id="share-native-btn" type="button" class="btn btn-secondary" hidden>${escapeHtml(t.share.nativeShareBtn)}</button>
-          </div>
-          <div class="wa-variants-block">
-            <strong class="wa-variants-title">${escapeHtml(t.share.whatsappVariantsTitle)}</strong>
+          <div class="share-group">
+            <strong class="share-group-title">${escapeHtml(t.share.whatsappVariantsTitle)}</strong>
             <div class="wa-variants-grid">
-              <a class="btn btn-whatsapp" data-wa-variant="en" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              <a class="btn btn-whatsapp" data-wa-variant="en" href="#" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp}<span>${escapeHtml(
                 t.share.whatsappEnBtn
-              )}</a>
-              <a class="btn btn-whatsapp" data-wa-variant="hi" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              )}</span></a>
+              <a class="btn btn-whatsapp" data-wa-variant="hi" href="#" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp}<span>${escapeHtml(
                 t.share.whatsappHiBtn
-              )}</a>
-              <a class="btn btn-whatsapp" data-wa-variant="mr" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              )}</span></a>
+              <a class="btn btn-whatsapp" data-wa-variant="mr" href="#" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp}<span>${escapeHtml(
                 t.share.whatsappMrBtn
-              )}</a>
+              )}</span></a>
+            </div>
+          </div>
+
+          <div class="share-group">
+            <strong class="share-group-title">${escapeHtml(t.share.otherPlatformsTitle)}</strong>
+            <div class="share-buttons-grid">
+              <a id="share-facebook-btn" class="btn btn-facebook" href="#" target="_blank" rel="noopener noreferrer">${ICONS.facebook}<span>${escapeHtml(
+                t.share.facebookBtn
+              )}</span></a>
+              <button id="share-copy-btn" type="button" class="btn btn-secondary">${ICONS.copy}<span>${escapeHtml(t.share.copyLinkBtn)}</span></button>
+              <button id="share-native-btn" type="button" class="btn btn-secondary" hidden>${ICONS.share}<span>${escapeHtml(t.share.nativeShareBtn)}</span></button>
             </div>
           </div>
           <div id="share-status" class="share-status" role="status" aria-live="polite"></div>
@@ -674,32 +683,9 @@ function renderPage({ lang, t, locales, config, isRootHome }) {
     <a class="btn btn-donate ${impactguruUrl ? "" : "is-disabled"}" href="${escapeHtml(donateHref)}" ${donateTargetAttrs} data-donate-cta>
       ${escapeHtml(t.hero.primaryCta)}
     </a>
-    <button id="sticky-whatsapp-btn" type="button" class="mobile-sticky-wa" style="border:none;cursor:pointer;" aria-label="${escapeHtml(
-      t.share.whatsappBtn
-    )}">
-      WA
-    </button>
-  </div>
-
-  <div id="wa-modal" class="wa-modal" role="dialog" aria-modal="true" aria-labelledby="wa-modal-title" aria-hidden="true">
-    <div class="wa-modal-card">
-      <div class="wa-modal-head">
-        <h2 id="wa-modal-title">${escapeHtml(t.share.whatsappModalTitle)}</h2>
-        <button id="wa-modal-close" type="button" class="wa-modal-close" aria-label="${escapeHtml(t.a11y.closeModal)}">✕</button>
-      </div>
-      <p class="wa-modal-sub">${escapeHtml(t.share.whatsappModalSubtitle)}</p>
-      <div class="wa-modal-actions">
-        <a class="btn btn-whatsapp" data-wa-variant="en" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
-          t.share.whatsappEnBtn
-        )}</a>
-        <a class="btn btn-whatsapp" data-wa-variant="hi" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
-          t.share.whatsappHiBtn
-        )}</a>
-        <a class="btn btn-whatsapp" data-wa-variant="mr" href="#" target="_blank" rel="noopener noreferrer">${escapeHtml(
-          t.share.whatsappMrBtn
-        )}</a>
-      </div>
-    </div>
+    <a class="mobile-sticky-share" href="#share-appeal" aria-label="${escapeHtml(t.hero.secondaryShareCta)}">
+      ${ICONS.share}
+    </a>
   </div>
 
   <div id="doc-modal" class="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" aria-hidden="true">
